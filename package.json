@@ -1,0 +1,16 @@
+{
+  "name": "portfolio",
+  "version": "1.0.0",
+  "description": "Professional Backend Developer Portfolio",
+  "main": "index.html",
+  "scripts": {
+    "build": "echo 'Portfolio is a static site - ready to deploy!'"
+  },
+  "keywords": [
+    "portfolio",
+    "developer",
+    "backend"
+  ],
+  "author": "Alex Rivera",
+  "license": "MIT"
+}
